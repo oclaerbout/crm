@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./app
+    container_name: crm-app-web
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${APP_PORT}:8000"
